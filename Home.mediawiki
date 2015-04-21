@@ -14,4 +14,8 @@ De Resolver heeft verschillende functionaliteiten:
 * Import&Export – een mogelijkheid om bestaande persistente Uri’s als een CSV-bestand te exporteren. Bij een import-actie wordt alle bestaande data volledig vervangen door data in het geïmporteerde bestand. 
 
 ==use cases==
-* [voorbereiding]
+* [[voorbereiding]]
+* [[activering URI's]]
+* [[koppelingen actualiseren]]
+* [[batch actualiseren]]
+
