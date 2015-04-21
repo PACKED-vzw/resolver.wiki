@@ -1,3 +1,14 @@
 Welcome to the Resolver wiki!
 
 *[[testfiles]]
+
+De Resolver heeft verschillende functionaliteiten:
+-	Entities – een overzicht van bestaande persistente URI’s
+-	Add entity – een scherm om een nieuwe persistente URI toe te voegen
+o	Add data
+o	Add representation
+o	Controle of alles nog actief is
+-	Users – een mogelijkheid om login en password aan te passen
+-	Stats – een scherm waar men de statistieken over het gebruik van persistente URI’s te zien krijgt
+-	Settings – een scherm war men de standaardmelding kan formuleren en aanpassen
+Import&Export – een mogelijkheid om bestaande persistente Uri’s als een CSV-bestand te exporteren. Bij een import-actie wordt alle bestaande data volledig vervangen door data in het geïmporteerde bestand. 
