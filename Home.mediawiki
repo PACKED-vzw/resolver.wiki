@@ -16,6 +16,6 @@ De Resolver heeft verschillende functionaliteiten:
 ==use cases==
 * [[voorbereiding]]
 * [[activering URI's]]
-* [[koppelingen actualiseren]]
-* [[batch actualiseren]]
+* [[handmatig links actualiseren]]
+* [[batch links actualiseren]]
 
