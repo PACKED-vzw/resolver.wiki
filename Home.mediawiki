@@ -1,7 +1,6 @@
 Welcome to the Resolver wiki!
 
-*[[testfiles]]
-
+==User Interface==
 De Resolver heeft verschillende functionaliteiten:
 * Entities – een overzicht van bestaande persistente URI’s
 * Add entity – een scherm om een nieuwe persistente URI toe te voegen
@@ -19,3 +18,4 @@ De Resolver heeft verschillende functionaliteiten:
 * [[handmatig links actualiseren]]
 * [[batch links actualiseren]]
 
+==CSV import file==
