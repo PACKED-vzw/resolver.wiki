@@ -19,3 +19,9 @@ De Resolver heeft verschillende functionaliteiten:
 * [[batch links actualiseren]]
 
 ==CSV import file==
+CSV datasets kunnen worden geïmporteerd via de user interface, maar ook via de command line.
+Als u toegang hebt tot de server via SSH, kan u ook datasets importeren met het volgende commando:
+```
+python import_csv.py <naam van CSV bestand>
+```
+Vergeet wel niet eerst de virtual environment te activeren alvorens CSV bestanden te importeren via de CLI.
